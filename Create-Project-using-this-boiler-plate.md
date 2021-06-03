@@ -24,9 +24,10 @@ A boiler-plate project to create an Open-Source Angular Application with set of 
 7. If needed, create new branch, preferably `beta`
 8. Run `node init.js "<BOT_NAME>" "<YOUR_EMAIL_ADDRESS>" "<FULL_NAME>"`, or if you can do following manually:
    1. Modify `--name` and `--email` in `.github/workflows/release.yaml`
-   2.  Update name in `LICENSE`
-   3.  Update email in `CODE_OF_CONDUCT`
-   4.  Change version in `package.json` to `0.0.0`
+   2. Update name in `LICENSE`
+   3. Update email in `CODE_OF_CONDUCT`
+   4. Clear content of `CHANGELOG.md`
+   5. Change version in `package.json` to `0.0.0`
 9.  Install dependencies: `npm i`
 10. Develop your app and test it
 11. Commit your changes using `npm run commit`
