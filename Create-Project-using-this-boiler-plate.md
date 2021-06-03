@@ -8,9 +8,7 @@
 
 [![Twitter](https://img.shields.io/twitter/url?style=social&url=https%3A%2F%2Fgithub.com%2Fshhdharmen%2Fangular-app-boilerplate)](https://twitter.com/intent/tweet?&url=https%3A%2F%2Fgithub.com%2Fshhdharmen%2Fangular-app-boilerplate&via=shhdharmen&text=A%20boiler-plate%20project%20to%20create%20an%20Open-Source%20@angular%20Application%20with%20set%20of%20most%20used%20and%20needed%20tooling.&hashtags=angular)
 
-A boiler-plate project to create an Open-Source Angular Application with set of most used and needed tooling.
-
-> This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.0.2.
+A boiler-plate project to create an Open-Source Angular Application with set of most used and needed tooling. See [version](#version) section for info about Angular and its packages' versions.
 
 ## Create Project using this boiler-plate
 
@@ -137,6 +135,39 @@ This boiler-plate comes with 2 workflows:
 | - | - | - |
 | `release.yaml` | `push` on `main` branch | ✅ Build<br>✅ Release through Semantic Release<br>✅ Deploy on GitHub Pages |
 | `test.yaml` | `push` on any branch except `main` | ✅ Lint<br>✅ Unit Test<br>✅ E2E Test<br>✅ Pre-release through Semantic Release |
+
+## Version
+
+```
+➜  angular-app-boilerplate git:(main) ng version
+
+     _                      _                 ____ _     ___
+    / \   _ __   __ _ _   _| | __ _ _ __     / ___| |   |_ _|
+   / △ \ | '_ \ / _` | | | | |/ _` | '__|   | |   | |    | |
+  / ___ \| | | | (_| | |_| | | (_| | |      | |___| |___ | |
+ /_/   \_\_| |_|\__, |\__,_|_|\__,_|_|       \____|_____|___|
+                |___/
+    
+
+Angular CLI: 12.0.3
+Node: 14.16.1
+Package Manager: npm 7.9.0
+OS: darwin x64
+
+Angular: 12.0.3
+... animations, cli, common, compiler, compiler-cli, core, forms
+... platform-browser, platform-browser-dynamic, router
+
+Package                         Version
+---------------------------------------------------------
+@angular-devkit/architect       0.1200.3
+@angular-devkit/build-angular   12.0.3
+@angular-devkit/core            12.0.3
+@angular-devkit/schematics      12.0.3
+@schematics/angular             12.0.3
+rxjs                            6.6.7
+typescript                      4.2.4
+```
 
 ## Contributors ✨
 
