@@ -29,9 +29,13 @@ A boiler-plate project to create an Open-Source Angular Application with set of 
    4. Clear content of `CHANGELOG.md`
    5. Change version in `package.json` to `0.0.0`
 9.  Install dependencies: `npm i`
-10. Develop your app and test it
-11. Commit your changes using `npm run commit`
-12. Push it and merge it with `main` branch
+10. All Contributors
+    1. Initialize `all-contributors` using `npx all-contributors init`
+    2. Add a contributor using `npx all-contributors add`
+    3. Generate all-contributors' table: `npx all-contributors generate`
+11. Develop your app and test it
+12. Commit your changes using `npm run commit`
+13. Push it and merge it with `main` branch
 
 ## Tools included
 
