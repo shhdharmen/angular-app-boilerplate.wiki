@@ -149,24 +149,25 @@ This boiler-plate comes with 2 workflows:
                 |___/
     
 
-Angular CLI: 12.0.3
+Angular CLI: 12.2.5
 Node: 14.16.1
 Package Manager: npm 7.9.0
 OS: darwin x64
 
-Angular: 12.0.3
+Angular: 12.2.5
 ... animations, cli, common, compiler, compiler-cli, core, forms
 ... platform-browser, platform-browser-dynamic, router
 
 Package                         Version
 ---------------------------------------------------------
-@angular-devkit/architect       0.1200.3
-@angular-devkit/build-angular   12.0.3
-@angular-devkit/core            12.0.3
-@angular-devkit/schematics      12.0.3
-@schematics/angular             12.0.3
+@angular-devkit/architect       0.1202.5
+@angular-devkit/build-angular   12.2.5
+@angular-devkit/core            12.2.5
+@angular-devkit/schematics      12.2.5
+@schematics/angular             12.2.5
 rxjs                            6.6.7
 typescript                      4.2.4
+
 ```
 
 ## Contributors ✨
